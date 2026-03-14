@@ -5,6 +5,7 @@ TalentTrack Job Portal is a modern web application that helps users search and e
 The application fetches real-time job listings using the JSearch API from RapidAPI and displays them in a user-friendly dashboard built with React.
 
 ## Live Demo
+https://talenttrackjobportal.netlify.app/
 
 talenttrackjobportal.netlify.app
 
